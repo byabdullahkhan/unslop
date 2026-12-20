@@ -17,7 +17,7 @@ Unslop is a UI/UX fix kit for vibe-coded websites — sites built with Lovable, 
 
 ---
 
-## ⚡ How to use it — 3 steps, 2 minutes
+## ⚡ How to use it — 3 steps to start
 
 | Step | What you do |
 |------|-------------|
@@ -62,7 +62,7 @@ The usual suspects:
 |-----------|---------|
 | Purple gradient hero | Warm off-white, one deep accent |
 | "Unlock Seamless Solutions 🚀" | "Restaurant websites that take orders" |
-| 3 identical emoji cards | Varied layout, real photos, real numbers |
+| 3 identical emoji cards | Varied layout, real photos, specific details |
 | Everything centered | Left-aligned, one clear first read |
 | Buttons: one flat state | Hover / focus / loading / disabled |
 | Mobile: squeezed desktop | Mobile-first, 44px tap targets |

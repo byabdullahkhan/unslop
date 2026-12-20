@@ -9,5 +9,5 @@
 - Line length 45–75 characters (`max-width: 65ch` on prose). Left-aligned body text; centered only for short hero lines.
 - Weights with intent: 400 body, 500/600 emphasis/UI, 700 headings. Not everything bold.
 
-**Verify:** Grep styles for font-size values — all from the scale. Read a full page at 390px without zooming or squinting.
+**Verify:** Grep styles (and utility classes like Tailwind's `text-[17px]`) for font-size values — all from the scale. Read a full page at 390px without zooming or squinting.
 **Skip if:** Never fully — every site has text. Single-page sites still get the scale.

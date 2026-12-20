@@ -19,7 +19,7 @@
   --surface: #ffffff;
   --text: #1a1a18;
   --muted: #5c5c58;        /* check ≥4.5:1 on --bg */
-  --border: #e5e2dc;
+  --border: #e5e2dc;       /* decorative dividers; input borders need a darker tone (≥3:1) */
   --accent: #166534;       /* ← owner's brand color goes here */
   --accent-hover: #14532d;
   --on-accent: #ffffff;

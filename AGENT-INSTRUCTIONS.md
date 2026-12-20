@@ -9,9 +9,11 @@ Make this website look professionally hand-crafted — like a human designer swe
 
 ## Ground rules (never break these)
 
+0. **Back up first.** Make sure the project is committed (or duplicated) before your first change, so any visual change can be rolled back. If you cannot commit, tell the user to duplicate the project first and wait for their go-ahead.
+
 1. **Keep what the owner likes.** Brand name, logo, and colors the owner chose stay. If unsure whether something is intentional, keep it and list it in the report as "kept — say the word and I'll change it". Never silently rebrand.
 2. **Audit before touching.** Step 0 produces a written list. Fix from the list, in order. No drive-by redesigns.
-3. **One item at a time, verified.** After each fix, view the affected pages at mobile (~390px) and desktop (~1280px) widths. A fix that breaks layout at either width is not done.
+3. **One item at a time, verified.** After each fix, view the affected pages at mobile (~390px) and desktop (~1280px) widths. A fix that breaks layout at either width is not done. If your environment cannot render/screenshot the site, say so: verify what you can from the code, then ask the owner for mobile + desktop screenshots and mark those items ⚠️ Needs owner decision until you have seen them — never claim ✅ Verified for a layout you have not seen.
 4. **No new features, no removed features, no changed behavior.** Same routes, same forms, same data. This is polish, not a rewrite.
 5. **Systems, not one-offs.** Define tokens (type scale, spacing scale, colors, radii, shadows) once and apply them everywhere. Random per-element values are the disease; do not add more.
 6. **Skip what doesn't exist.** No forms → forms section is N/A. No images → images section is N/A. Mark it, move on, never error and never invent placeholder content to "complete" a section.
@@ -75,6 +77,13 @@ Real, relevant imagery over generic stock/3D blobs; consistent aspect ratios and
 ### 13. Human copy — `docs/13-copy.md`
 Concrete over grandiose: what it is, who it's for, what happens next. Cut "unlock/seamless/elevate/revolutionize", exclamation spam, and emoji in UI text. Buttons say the outcome ("Send order", not "Submit").
 
+## Final verification pass
+
+1. Every route at 390px and 1280px: no horizontal scroll, no overlap, no clipped text.
+2. Tab through each page: focus always visible, order logical.
+3. Core flows still work: nav, forms submit, primary actions complete.
+4. Build passes; no console errors introduced.
+
 ## Completion gate — you may not stop halfway
 
 Walk `CHECKLIST.md` line by line. Every line ends in exactly one state:
@@ -85,13 +94,6 @@ Walk `CHECKLIST.md` line by line. Every line ends in exactly one state:
 - ⚠️ **Needs owner decision** — brand/color/content choices only the owner can make; ask one clear question per item.
 
 Any line in none of these states = not done. Go back and finish it. Never end with "the rest looks fine".
-
-## Final verification pass
-
-1. Every route at 390px and 1280px: no horizontal scroll, no overlap, no clipped text.
-2. Tab through each page: focus always visible, order logical.
-3. Core flows still work: nav, forms submit, primary actions complete.
-4. Build passes; no console errors introduced.
 
 ## Report format (give this to the user)
 

@@ -27,7 +27,7 @@ it to a smart friend.
 
 1. Open an issue first for anything bigger than a typo, so we agree on shape.
 2. Fork, branch, make the change, keep docs in the same structure as the
-   existing ones (what it is → how to check → the fix → verify → skip-if).
+   existing ones (the tell → fix → verify → skip-if).
 3. Open a PR and fill in the template.
 
 Small fixes (typos, links) can go straight to a PR.

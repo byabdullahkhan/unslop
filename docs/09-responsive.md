@@ -10,4 +10,4 @@
 - Nav: simple, obvious menu on mobile; current page indicated; header doesn't cover content when jumping to anchors.
 
 **Verify:** Every route at 390px and 1280px: no scroll-x, no overlap/clipping, readable without zoom, actions tappable.
-**Skip if:** Never — most visitors are on phones; this section is mandatory.
+**Skip if:** Never — for most consumer sites the majority of traffic is mobile; this section is mandatory.

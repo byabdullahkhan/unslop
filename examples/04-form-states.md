@@ -22,7 +22,8 @@
     <label for="phone">WhatsApp number</label>
     <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" />
   </div>
-  <button type="submit"><!-- loading: disabled + "Sending…" --></button>
+  <button type="submit">Send order</button>
+  <!-- while sending: disabled + label "Sending…" -->
 </form>
 ```
 Plus: values kept on error, focus moves to first error, success says what happened and what happens next.
