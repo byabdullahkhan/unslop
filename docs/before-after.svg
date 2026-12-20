@@ -1,25 +1,163 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-label="Before and after illustration">
-  <defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
-  <rect width="1280" height="520" fill="#0b0f14"/>
-  <text x="70" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#f5f7fa">BEFORE</text>
-  <text x="680" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#ffb454">AFTER</text>
-  <g>
-    <rect x="70" y="80" width="530" height="370" rx="18" fill="url(#grad)"/>
-    <text x="335" y="160" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#ffffff">Unlock Seamless Solutions</text>
-    <text x="335" y="198" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#e9e4ff">Supercharge your workflow with AI-powered synergy</text>
-    <rect x="245" y="228" width="180" height="46" rx="23" fill="#ffffff"/><text x="335" y="258" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#6d28d9">Get Started</text>
-    <g fill="#ffffff" fill-opacity="0.22"><rect x="105" y="310" width="140" height="100" rx="14"/><rect x="265" y="310" width="140" height="100" rx="14"/><rect x="425" y="310" width="140" height="100" rx="14"/></g>
-    <text x="175" y="368" text-anchor="middle" font-size="34">🚀</text><text x="335" y="368" text-anchor="middle" font-size="34">⚡</text><text x="495" y="368" text-anchor="middle" font-size="34">🎯</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="780" viewBox="0 0 1440 780" role="img" aria-label="Before and after illustration: AI-slop website versus hand-crafted website">
+  <defs>
+    <linearGradient id="slop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="0.55" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="slopBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ec4899"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#7c5a36" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="clipBefore"><rect x="48" y="96" width="656" height="600" rx="20"/></clipPath>
+    <clipPath id="clipAfter"><rect x="736" y="96" width="656" height="600" rx="20"/></clipPath>
+  </defs>
+
+  <rect width="1440" height="780" fill="#0b0f14"/>
+
+  <!-- Labels -->
+  <text x="48" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="4" fill="#f5f7fa">BEFORE</text>
+  <text x="212" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#8b98a9">the AI look</text>
+  <text x="736" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="4" fill="#ffb454">AFTER</text>
+  <text x="866" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#8b98a9">hand-crafted</text>
+
+  <!-- ============ BEFORE ============ -->
+  <g filter="url(#shadow)">
+    <rect x="48" y="96" width="656" height="600" rx="20" fill="#ffffff"/>
   </g>
-  <g>
-    <rect x="680" y="80" width="530" height="370" rx="18" fill="#faf7f2"/>
-    <text x="730" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3" fill="#c2410c">FOR RESTAURANTS</text>
-    <text x="730" y="205" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#1c1917">Websites that</text>
-    <text x="730" y="252" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#1c1917">take orders.</text>
-    <text x="730" y="292" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#57534e">Menu, photos and WhatsApp ordering — live in days.</text>
-    <rect x="730" y="322" width="168" height="50" rx="10" fill="#1c1917"/><text x="814" y="354" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#ffffff">See a demo</text>
-    <rect x="918" y="322" width="150" height="50" rx="10" fill="none" stroke="#d6d3d1" stroke-width="2"/><text x="993" y="354" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#44403c">Pricing</text>
-    <text x="730" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#78716c">Left-aligned · one accent · real words · clear first read</text>
+  <g clip-path="url(#clipBefore)">
+    <rect x="48" y="140" width="656" height="556" fill="url(#slop)"/>
+    <!-- browser chrome -->
+    <rect x="48" y="96" width="656" height="44" fill="#e8eaed"/>
+    <circle cx="76" cy="118" r="7" fill="#f87171"/>
+    <circle cx="100" cy="118" r="7" fill="#fbbf24"/>
+    <circle cx="124" cy="118" r="7" fill="#34d399"/>
+    <rect x="176" y="104" width="400" height="28" rx="14" fill="#ffffff"/>
+    <text x="376" y="123" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#6b7280">saffron-table.lovable.app</text>
+
+    <!-- slop nav -->
+    <text x="88" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#ffffff">✨ SaffronAI</text>
+    <text x="376" y="174" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#e9e4ff">Home&#160;&#160;&#160;Features&#160;&#160;&#160;Pricing&#160;&#160;&#160;About</text>
+    <rect x="564" y="150" width="100" height="38" rx="19" fill="url(#slopBtn)"/>
+    <text x="614" y="175" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">Sign Up</text>
+
+    <!-- badge -->
+    <rect x="236" y="204" width="280" height="34" rx="17" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-opacity="0.35"/>
+    <text x="376" y="227" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#ffffff">🚀 #1 AI-Powered Platform</text>
+
+    <!-- headline -->
+    <text x="376" y="296" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#ffffff">Unlock Seamless</text>
+    <text x="376" y="348" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#ffffff">Dining Solutions 🚀</text>
+    <text x="376" y="390" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#e9e4ff">Supercharge your restaurant with AI-powered</text>
+    <text x="376" y="416" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#e9e4ff">synergy and next-gen experiences.</text>
+
+    <!-- buttons -->
+    <rect x="226" y="440" width="160" height="50" rx="25" fill="#ffffff"/>
+    <text x="306" y="472" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#6d28d9">Get Started</text>
+    <rect x="402" y="440" width="160" height="50" rx="25" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="2"/>
+    <text x="482" y="472" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#ffffff">Learn More</text>
+
+    <!-- identical emoji cards -->
+    <g fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.25">
+      <rect x="88" y="522" width="181" height="104" rx="16"/>
+      <rect x="285" y="522" width="181" height="104" rx="16"/>
+      <rect x="482" y="522" width="181" height="104" rx="16"/>
+    </g>
+    <text x="178" y="566" text-anchor="middle" font-size="32">🚀</text>
+    <text x="375" y="566" text-anchor="middle" font-size="32">⚡</text>
+    <text x="572" y="566" text-anchor="middle" font-size="32">🎯</text>
+    <text x="178" y="596" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Fast</text>
+    <text x="375" y="596" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Powerful</text>
+    <text x="572" y="596" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Scalable</text>
+    <text x="178" y="616" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ddd6fe">Lorem ipsum dolor</text>
+    <text x="375" y="616" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ddd6fe">Lorem ipsum dolor</text>
+    <text x="572" y="616" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ddd6fe">Lorem ipsum dolor</text>
+
+    <text x="376" y="664" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#c7d2fe">TRUSTED BY INNOVATIVE TEAMS WORLDWIDE</text>
   </g>
-  <text x="640" y="495" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#93a1b3">Illustration of the idea — not a screenshot of a real product.</text>
+
+  <!-- ============ AFTER ============ -->
+  <g filter="url(#shadow)">
+    <rect x="736" y="96" width="656" height="600" rx="20" fill="#faf7f2"/>
+  </g>
+  <g clip-path="url(#clipAfter)">
+    <!-- browser chrome -->
+    <rect x="736" y="96" width="656" height="44" fill="#efe9df"/>
+    <circle cx="764" cy="118" r="7" fill="#d8cfc0"/>
+    <circle cx="788" cy="118" r="7" fill="#d8cfc0"/>
+    <circle cx="812" cy="118" r="7" fill="#d8cfc0"/>
+    <rect x="864" y="104" width="400" height="28" rx="14" fill="#ffffff"/>
+    <text x="1064" y="123" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#78716c">saffrontable.pk</text>
+
+    <!-- nav -->
+    <text x="776" y="176" font-family="Georgia,'Times New Roman',serif" font-size="24" font-weight="700" fill="#1c1917">Saffron Table<tspan fill="#c2410c">.</tspan></text>
+    <text x="1046" y="174" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#44403c">Menu</text>
+    <text x="1112" y="174" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#44403c">Story</text>
+    <text x="1174" y="174" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#44403c">Visit</text>
+    <rect x="1244" y="150" width="108" height="38" rx="19" fill="#1c1917"/>
+    <text x="1298" y="175" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#faf7f2">Order now</text>
+    <line x1="776" y1="204" x2="1352" y2="204" stroke="#e7dfd3" stroke-width="1"/>
+
+    <!-- hero text -->
+    <text x="776" y="248" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3.5" fill="#c2410c">KARACHI · SINCE 2019</text>
+    <text x="774" y="300" font-family="Georgia,'Times New Roman',serif" font-size="50" font-weight="700" letter-spacing="-0.5" fill="#1c1917">Hot kebabs,</text>
+    <text x="774" y="354" font-family="Georgia,'Times New Roman',serif" font-size="50" font-weight="700" letter-spacing="-0.5" fill="#1c1917">straight off</text>
+    <text x="774" y="408" font-family="Georgia,'Times New Roman',serif" font-size="50" font-weight="700" font-style="italic" letter-spacing="-0.5" fill="#c2410c">the charcoal.</text>
+    <text x="776" y="446" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#57534e">Seekh kebabs and tikka from a real</text>
+    <text x="776" y="472" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#57534e">tandoor, naan baked to order.</text>
+
+    <!-- actions -->
+    <rect x="776" y="496" width="168" height="50" rx="25" fill="#c2410c"/>
+    <text x="860" y="528" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ffffff">See the menu</text>
+    <text x="968" y="528" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#1c1917">Book a table</text>
+    <line x1="968" y1="536" x2="1078" y2="536" stroke="#c2410c" stroke-width="2"/>
+
+    <!-- menu panel -->
+    <g filter="url(#cardShadow)">
+      <rect x="1120" y="232" width="232" height="314" rx="18" fill="#ffffff"/>
+    </g>
+    <rect x="1120" y="232" width="232" height="314" rx="18" fill="none" stroke="#e7dfd3"/>
+    <text x="1144" y="272" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#a8a29e">TODAY'S SPECIALS</text>
+
+    <text x="1144" y="308" font-family="Georgia,'Times New Roman',serif" font-size="18" font-weight="700" fill="#1c1917">Seekh Kebab</text>
+    <text x="1328" y="308" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#44403c">650</text>
+    <text x="1144" y="330" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#78716c">4 pc · mint chutney</text>
+    <rect x="1246" y="316" width="82" height="22" rx="11" fill="#fff1e6"/>
+    <text x="1287" y="331" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#c2410c">Most ordered</text>
+
+    <line x1="1144" y1="352" x2="1328" y2="352" stroke="#f0e9dd"/>
+    <text x="1144" y="384" font-family="Georgia,'Times New Roman',serif" font-size="18" font-weight="700" fill="#1c1917">Chicken Tikka</text>
+    <text x="1328" y="384" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#44403c">550</text>
+    <text x="1144" y="406" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#78716c">Leg piece · lemon, onion</text>
+
+    <line x1="1144" y1="428" x2="1328" y2="428" stroke="#f0e9dd"/>
+    <text x="1144" y="460" font-family="Georgia,'Times New Roman',serif" font-size="18" font-weight="700" fill="#1c1917">Garlic Naan</text>
+    <text x="1328" y="460" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#44403c">120</text>
+    <text x="1144" y="482" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#78716c">Baked when you order</text>
+
+    <rect x="1144" y="498" width="184" height="34" rx="17" fill="#1c1917"/>
+    <text x="1236" y="520" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#faf7f2">Order on WhatsApp</text>
+
+    <!-- feature row -->
+    <line x1="776" y1="584" x2="1352" y2="584" stroke="#e7dfd3"/>
+    <text x="776" y="618" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#c2410c">01</text>
+    <text x="976" y="618" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#c2410c">02</text>
+    <text x="1176" y="618" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#c2410c">03</text>
+
+    <text x="776" y="646" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#1c1917">Order on WhatsApp</text>
+    <text x="976" y="646" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#1c1917">Hot at your door</text>
+    <text x="1176" y="646" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#1c1917">Family hall</text>
+
+    <text x="776" y="670" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#78716c">No app, no signup.</text>
+    <text x="976" y="670" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#78716c">Sealed boxes, our rider.</text>
+    <text x="1176" y="670" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#78716c">Room for sixty guests.</text>
+  </g>
+
+  <text x="720" y="744" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#8b98a9">Illustration of the idea — not a screenshot of a real product.</text>
 </svg>
