@@ -56,7 +56,7 @@ The usual suspects:
 
 ## Before / after (the idea)
 
-<img src="docs/before-after.svg" alt="Before: purple gradient, centered, emoji cards. After: warm off-white, left-aligned, one accent, real words." width="100%">
+<img src="docs/before-after.png" alt="Before: purple gradient, centered, emoji cards. After: Apple-clean, white, one accent, real dashboard." width="100%">
 
 | ❌ Before | ✅ After |
 |-----------|---------|
