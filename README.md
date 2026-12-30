@@ -103,6 +103,9 @@ Worked examples in [`examples/`](./examples/), including drop-in design tokens.
 **Does it work with Lovable / Bolt / v0 / Cursor / Replit / Claude Code?**
 Yes. It's plain instructions your AI reads and follows — no install, no plugin, no account. If your AI can read a link or a file in your project, it can use this.
 
+**What if my AI can't open the link?**
+Copy [`AGENT-INSTRUCTIONS.md`](./AGENT-INSTRUCTIONS.md) into your project (or paste its contents into the chat) and tell your AI to follow that file. The link is just the convenient route — the instructions themselves are what matter, and they work the same pasted in.
+
 **Will it redesign my whole site and break things?**
 No. It audits first, fixes item by item, keeps your brand and the colors you like, and verifies mobile and desktop after each change. Commit or back up first anyway — good practice before any visual overhaul.
 
