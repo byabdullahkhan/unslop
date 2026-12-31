@@ -15,6 +15,8 @@
 
 Unslop is a UI/UX fix kit for vibe-coded websites — sites built with Lovable, Bolt, v0, Cursor, Replit, or Claude Code that work fine but *look* generated: purple gradients, identical cards, emoji icons, everything centered, five fonts fighting. You don't need design vocabulary. Your AI does. This repo gives it the exact instructions.
 
+**Honest scope:** Unslop fixes *design* — typography, spacing, color, hierarchy, states, copy — and removes the AI look. It does not add award-level movement: no scroll stories, no parallax, no pinned scenes. Those sites are specialist hand-craft, and no prompt kit honestly delivers them. A calm, clear, specific site that looks like a human cared is the promise — nothing more, nothing less.
+
 ---
 
 ## ⚡ How to use it — 3 steps to start
@@ -67,7 +69,7 @@ The usual suspects:
 | Buttons: one flat state | Hover / focus / loading / disabled |
 | Mobile: squeezed desktop | Mobile-first, 44px tap targets |
 
-Worked examples in [`examples/`](./examples/), including drop-in design tokens.
+Worked examples in [`examples/`](./examples/), including drop-in design tokens. The design principles behind the fixes — distilled from studying the world's best sites, design only, no movement claims — are in [`docs/design-principles.md`](docs/design-principles.md).
 
 ## What gets fixed
 
@@ -83,7 +85,7 @@ Worked examples in [`examples/`](./examples/), including drop-in design tokens.
 | 8 | Empty / loading / error states | The screens AI forgets to design | [docs/08-states.md](docs/08-states.md) |
 | 9 | Mobile-first responsive | Designed for the phone, enhanced for desktop | [docs/09-responsive.md](docs/09-responsive.md) |
 | 10 | Accessibility basics | Contrast, focus, tap targets, alt text | [docs/10-accessibility.md](docs/10-accessibility.md) |
-| 11 | Motion | Subtle, purposeful, respects reduced-motion | [docs/11-motion.md](docs/11-motion.md) |
+| 11 | Light motion only | Quick UI feedback; decorative animation removed | [docs/11-motion.md](docs/11-motion.md) |
 | 12 | Images & icons | Real imagery, one icon family, no emoji UI | [docs/12-images-icons.md](docs/12-images-icons.md) |
 | 13 | Human copy | Words a person would actually say | [docs/13-copy.md](docs/13-copy.md) |
 
@@ -97,6 +99,7 @@ Worked examples in [`examples/`](./examples/), including drop-in design tokens.
 - **Item by item, verified.** No giant unverifiable redesign leap.
 - **No new features, no broken flows.** This is a polish pass, not a rewrite.
 - **Skip what doesn't exist.** No forms? That section is marked N/A, not faked.
+- **Identity, not costume.** The look is derived from your business, never copied from a famous site — two businesses in the same trade must not come out looking the same.
 
 ## FAQ
 
@@ -116,7 +119,10 @@ Yes, MIT licensed. Personal and commercial projects both fine.
 Only if it's doing the generic-AI-look job. Tell your AI which colors you like and the instructions require keeping them — the fix is discipline (one accent, real neutrals), not a forced rebrand.
 
 **Will this make my site win design awards?**
-No promises like that here. It removes the tells that make visitors think "AI made this, nobody cared" and replaces vibes-based spacing/type/color with a system. That alone puts you ahead of most AI-built sites.
+No. Award sites are built by specialist teams with Webflow, Three.js, and GSAP over weeks — this kit will not pretend otherwise. It removes the tells that make visitors think "AI made this, nobody cared" and replaces vibes-based spacing/type/color with a system. That alone puts you ahead of most AI-built sites.
+
+**Will it add scroll animations and movement?**
+No — deliberately. Light UI feedback only (hover, expand/collapse, quick entrances), and decorative animation gets removed, not added. Movement done badly is itself an AI tell.
 
 ## Sister repo
 
